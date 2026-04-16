@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Theme Colors using Body Classes */
+body.theme-1 {
+    background: #0f172a;
+    --primary-color: #38bdf8;
+}
+body.theme-2 {
+    background: #0b1511;
+    --primary-color: #10b981;
+}
+body.theme-3 {
+    background: #1a102f;
+    --primary-color: #a855f7;
+}
+
+body {
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: background 0.5s ease;
+    overflow-x: hidden;
+}
+
+/* Navbar Style */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--primary-color);
+    transition: color 0.5s;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+    color: var(--primary-color);
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #000;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+/* Hero Section Style */
+.hero-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+    display: none;
+    animation: fadeIn 0.6s ease-in-out forwards;
+}
+
+.hero-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: var(--primary-color);
+    transition: color 0.5s;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    padding: 12px 30px;
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: var(--primary-color);
+    color: #000;
+}
+
+/* Bottom Cards Style */
+.cards-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    width: 250px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card:hover, .card.active {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-10px);
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-icon {
+    font-size: 2rem;
+    color: #94a3b8;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.card:hover .card-icon, .card.active .card-icon {
+    color: var(--primary-color);
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar { padding: 15px 20px; }
+    .nav-links { display: none; } /* Mobile এ সিম্পল রাখার জন্য মেনু হাইড করা হয়েছে */
+    
+    .hero-content h1 { font-size: 2.2rem; }
+    
+    .cards-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card { width: 90%; }
+}
+/* navar css mobile resposive */
+/* --- Desktop Styles --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a.active, .nav-links a:hover {
+    color: #ff4757; /* আপনার থিম কালার অনুযায়ী পরিবর্তন করতে পারেন */
+}
+
+.nav-btn {
+    background: #ff4757;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hamburger {
+    display: none; /* ডেক্সটপে লুকানো থাকবে */
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.mobile-btn { display: none; }
+
+/* --- Mobile Responsive (Max 768px) --- */
+@media (max-width: 768px) {
+    .nav-btn { display: none; } /* মেইন বাটন লুকানো */
+    
+    .hamburger { display: block; } /* হ্যামবার্গার মেনু দেখানো */
+
+    .nav-links {
+        position: fixed;
+        right: -100%; /* শুরুতে বাইরে থাকবে */
+        top: 0;
+        height: 100vh;
+        width: 70%;
+        background: rgba(0, 0, 0, 0.95);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: 0.5s ease-in-out;
+        box-shadow: -10px 0 20px rgba(0,0,0,0.5);
+    }
+
+    .nav-links.active {
+        right: 0; /* ক্লিক করলে ভেতরে আসবে */
+    }
+
+    .nav-links li {
+        margin: 20px 0;
+    }
+
+    .nav-links a {
+        font-size: 1.2rem;
+    }
+
+    .mobile-btn {
+        display: block;
+        margin-top: 20px;
+    }
+    
+    .mobile-btn a {
+        background: #ff4757;
+        padding: 10px 30px;
+        border-radius: 5px;
+    }
+}

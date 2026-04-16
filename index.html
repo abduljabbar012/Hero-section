@@ -1,0 +1,75 @@
+v<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Card Hero Section</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-1">
+<nav class="navbar">
+    <div class="logo">Dev<span>Craft</span></div>
+    
+    <div class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+        <li class="mobile-btn"><a href="#">Get Started</a></li>
+    </ul>
+
+    <div class="nav-btn">Get Started</div>
+</nav>
+
+    <section class="hero-container">
+        
+        <div class="hero-content active" id="content-1">
+            <h1>Creative <span>Design</span> Experience</h1>
+            <p>আমরা তৈরি করি অসাধারণ এবং দৃষ্টিনন্দন ওয়েবসাইট ডিজাইন যা আপনার ব্র্যান্ডকে সবার থেকে আলাদা করে তুলবে। আজই আমাদের সাথে আপনার যাত্রা শুরু করুন।</p>
+            <button class="hero-btn">Explore More</button>
+        </div>
+
+        <div class="hero-content" id="content-2">
+            <h1>Modern <span>Development</span> Power</h1>
+            <p>লেটেস্ট টেকনোলজি এবং ক্লিন কোডিংয়ের মাধ্যমে আমরা আপনার আইডিয়াকে বাস্তবে রূপ দিই। হাই-স্পিড এবং সিকিউর কোডিং আমাদের প্রধান বৈশিষ্ট্য।</p>
+            <button class="hero-btn">Read Case Study</button>
+        </div>
+
+        <div class="hero-content" id="content-3">
+            <h1>Scale Your <span>Business</span> Fast</h1>
+            <p>আপনার ব্যবসাকে ডিজিটালি বড় করতে এবং সঠিক কাস্টমারের কাছে পৌঁছাতে আমরা সাহায্য করি। সঠিক মার্কেটিং স্ট্র্যাটেজি আপনার সফলতার চাবিকাঠি।</p>
+            <button class="hero-btn">Get Consultant</button>
+        </div>
+
+    </section>
+
+    <div class="cards-wrapper">
+        
+        <div class="card active" data-target="content-1" data-theme="theme-1">
+            <div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>Click to view details</p>
+        </div>
+
+        <div class="card" data-target="content-2" data-theme="theme-2">
+            <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Web Dev</h3>
+            <p>Click to view details</p>
+        </div>
+
+        <div class="card" data-target="content-3" data-theme="theme-3">
+            <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Marketing</h3>
+            <p>Click to view details</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
